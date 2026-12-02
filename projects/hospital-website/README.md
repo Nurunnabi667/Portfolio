@@ -1,70 +1,56 @@
 # Hospital & Healthcare Website Design
 
-A modern, professional, and responsive healthcare website designed with WordPress and Elementor.
+A modern, professional, and responsive hospital website designed using WordPress and Elementor.
 
 ## Project Overview
 
-This project showcases a professional hospital website concept designed to provide a user-friendly digital experience for patients and healthcare providers.
+This project showcases a modern healthcare website concept focused on creating a professional online presence for hospitals and healthcare providers.
+
+The design emphasizes user experience, accessibility, trust, and easy access to healthcare information.
 
 ## Key Features
 
-- Modern homepage design
-- Doctor profile showcase
-- Medical department sections
-- Appointment booking interface
-- Patient-focused user experience
-- Contact and inquiry section
-- Responsive website layout
+- Modern and professional homepage
+- Doctor profile section
+- Medical departments showcase
+- Appointment booking section
+- Patient-focused website layout
+- Contact information section
+- Responsive design for mobile, tablet, and desktop
 
 ## Technologies Used
 
 - WordPress
 - Elementor
+- Elementor Pro (if applicable)
 - HTML5
 - CSS3
 
 ## Design Highlights
 
-- Clean and professional UI
-- Healthcare-focused visual design
+- Clean and modern UI
+- Healthcare-focused visual presentation
 - User-friendly navigation
 - Clear call-to-action sections
-- Mobile-responsive layout
+- Responsive layout
 
-## Project Screenshots
-
-### Homepage
-
-![Hospital Homepage](screenshots/homepage.png)
-
-### Doctors Section
-
-![Doctors Section](screenshots/doctors-section.png)
-
-### Departments
-
-![Medical Departments](screenshots/departments.png)
-
-### Contact Section
-
-![Contact Section](screenshots/contact-section.png)
-
-### Mobile View
-
-![Mobile Responsive View](screenshots/mobile-view.png)
-
-## Live Demo
-
-Not publicly hosted yet.
-
-## Project Category
-
-Healthcare / Hospital Website
-
-## Project Type
-
-Portfolio / Demo Project
 
 ## Developer
 
 WordPress Website Developer | Elementor Specialist
+
+## Features
+- Modern homepage
+- Doctor profiles
+- Medical departments
+- Appointment section
+- Contact information
+
+## Technologies
+- WordPress
+- Elementor
+- CSS
+
+## Screenshots
+Screenshots will be added soon.
+
