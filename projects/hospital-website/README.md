@@ -1,48 +1,70 @@
-# Hospital Website
+# Hospital & Healthcare Website Design
 
-A modern healthcare website designed with WordPress and Elementor.
-
-## Features
-- Modern homepage
-- Doctor profiles
-- Medical departments
-- Appointment section
-- Contact information
-
-## Technologies
-- WordPress
-- Elementor
-- CSS
+A modern, professional, and responsive healthcare website designed with WordPress and Elementor.
 
 ## Project Overview
 
-A professional and modern hospital website
-designed to improve patient experience and
-provide easy access to healthcare information.
+This project showcases a professional hospital website concept designed to provide a user-friendly digital experience for patients and healthcare providers.
 
 ## Key Features
 
-- Professional homepage design
-- Doctor profile sections
-- Medical department showcase
-- Appointment booking section
-- Responsive mobile layout
-- Contact and location information
+- Modern homepage design
+- Doctor profile showcase
+- Medical department sections
+- Appointment booking interface
+- Patient-focused user experience
+- Contact and inquiry section
+- Responsive website layout
 
 ## Technologies Used
 
 - WordPress
 - Elementor
-- CSS3
 - HTML5
+- CSS3
+
+## Design Highlights
+
+- Clean and professional UI
+- Healthcare-focused visual design
+- User-friendly navigation
+- Clear call-to-action sections
+- Mobile-responsive layout
 
 ## Project Screenshots
 
-Coming Soon
+### Homepage
+
+![Hospital Homepage](screenshots/homepage.png)
+
+### Doctors Section
+
+![Doctors Section](screenshots/doctors-section.png)
+
+### Departments
+
+![Medical Departments](screenshots/departments.png)
+
+### Contact Section
+
+![Contact Section](screenshots/contact-section.png)
+
+### Mobile View
+
+![Mobile Responsive View](screenshots/mobile-view.png)
 
 ## Live Demo
 
-Coming Soon
+Not publicly hosted yet.
 
-## Screenshots
-Screenshots will be added soon.
+## Project Category
+
+Healthcare / Hospital Website
+
+## Project Type
+
+Portfolio / Demo Project
+
+## Developer
+
+WordPress Website Developer | Elementor Specialist
