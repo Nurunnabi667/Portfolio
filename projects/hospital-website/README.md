@@ -52,5 +52,6 @@ WordPress Website Developer | Elementor Specialist
 - CSS
 
 ## Screenshots
-screenshots/Hospital.jpg
+screenshots/
+            ├── Hospital.jpg
 
