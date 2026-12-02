@@ -1,6 +1,6 @@
 # Portfolio
 Professional WordPress and Elementor website design projects, demos, and portfolio showcase.
-# WordPress & Elementor Portfolio
+# My Portfolios
 
 Welcome to my WordPress and Elementor website design portfolio!
 
