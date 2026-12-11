@@ -1,54 +1,43 @@
-# Portfolio
-Professional WordPress and Elementor website design projects, demos, and portfolio showcase.
-# My Portfolios
+# WordPress & Elementor Portfolio · Nurun Nabi Prince
 
-Welcome to my WordPress and Elementor website design portfolio!
+Website designs and demo projects built with **WordPress, Elementor Pro, WooCommerce and Divi**, for small businesses, healthcare, real estate, restaurants and online stores.
 
-I specialize in creating modern, professional, responsive, and user-friendly websites for businesses and individuals.
+[![Hire me on Upwork](https://img.shields.io/badge/Hire%20me%20on-Upwork-14a800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~013503446b244cd9b4)
 
-## 🚀 About This Repository
+---
 
-This repository showcases my website design and development projects using WordPress and Elementor.
+## 🌐 Live demo websites
 
-## 💻 Technologies Used
+| Demo | Link |
+|---|---|
+| e-Markizy | [e-markizy.liveblog365.com](https://e-markizy.liveblog365.com) |
+| e-Markizy (version 2) | [e-markizy1.liveblog365.com](https://e-markizy1.liveblog365.com) |
+| Nomadic Road | [nomadicroad.liveblog365.com](https://nomadicroad.liveblog365.com) |
 
-- WordPress
-- Elementor
-- Elementor Pro (where applicable)
-- HTML5
-- CSS3
-- JavaScript (where applicable)
+## 📂 Design projects
 
-## 📂 Portfolio Projects
+| Project | Niche | Status |
+|---|---|---|
+| [Hospital & Healthcare Website](projects/hospital-website) | Healthcare | ✅ Screenshots available |
+| [Real Estate Website](projects/real-estate-website) | Real estate | 🛠️ In progress |
+| [Restaurant Website](projects/restaurant-website) | Food & hospitality | 🛠️ In progress |
+| [E-commerce Website](projects/ecommerce-website) | Online store (WooCommerce) | 🛠️ In progress |
+| [Cleaning Service Website](projects/cleaning-service-website) | Local service business | 🛠️ In progress |
 
-Here you will find different types of website projects, including:
+### Featured: Carewell Hospital homepage
 
-- Business Websites
-- Healthcare & Hospital Websites
-- Cleaning Service Websites
-- Real Estate Websites
-- Restaurant Websites
-- E-commerce Websites
-- Landing Pages
+![Carewell Hospital homepage design](projects/hospital-website/screenshots/carewell-homepage.jpg)
 
-## ✨ Key Features
+---
 
-- Modern and professional UI design
-- Fully responsive layouts
-- Mobile-friendly user experience
-- Clean and organized design
-- User-friendly navigation
-- Conversion-focused sections
+## 🧰 What every project focuses on
 
-## 📸 Project Screenshots
-
-Screenshots of individual projects will be added here.
-
-## 👨‍💻 About Me
-
-I am a WordPress Website Developer specializing in Elementor website design. My goal is to help businesses establish a professional online presence through modern and effective website solutions.
+- Responsive layouts that work on mobile, tablet and desktop
+- Clear calls to action (book, call, buy, enquire)
+- Clean, easy navigation
+- Fast loading and on-page SEO basics
 
 ## 📩 Contact
 
-Available for freelance website design and development projects.
-
+Available for freelance WordPress projects: new websites, redesigns, WooCommerce stores, speed optimization and fixes.
+👉 [Message me on Upwork](https://www.upwork.com/freelancers/~013503446b244cd9b4)

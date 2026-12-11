@@ -1,58 +1,26 @@
-# Hospital & Healthcare Website Design
+# Hospital & Healthcare Website
 
-A modern, professional, and responsive hospital website designed using WordPress and Elementor.
+A modern, responsive hospital website design built with **WordPress and Elementor**.
 
-## Project Overview
+![Carewell Hospital homepage](screenshots/carewell-homepage.jpg)
 
-This project showcases a modern healthcare website concept focused on creating a professional online presence for hospitals and healthcare providers.
+## The goal
 
-The design emphasizes user experience, accessibility, trust, and easy access to healthcare information.
+Give a hospital or clinic a trustworthy online presence where patients can quickly find a doctor, explore departments and book an appointment.
 
-## Key Features
+## Key sections
 
-- Modern and professional homepage
-- Doctor profile section
-- Medical departments showcase
-- Appointment booking section
-- Patient-focused website layout
-- Contact information section
-- Responsive design for mobile, tablet, and desktop
+- Hero section with a clear **Book Appointment** call to action
+- Highlights: patient-first care, expert team, advanced care, 24/7 support
+- Trust counters (patients, doctors, departments, years of experience)
+- Doctor profiles and medical departments
+- Appointment booking and contact information
+- Responsive layout for mobile, tablet and desktop
 
-## Technologies Used
+## Built with
 
-- WordPress
-- Elementor
-- Elementor Pro (if applicable)
-- HTML5
-- CSS3
+WordPress · Elementor · HTML5 · CSS3
 
-## Design Highlights
+---
 
-- Clean and modern UI
-- Healthcare-focused visual presentation
-- User-friendly navigation
-- Clear call-to-action sections
-- Responsive layout
-
-
-## Developer
-
-WordPress Website Developer | Elementor Specialist
-
-## Features
-- Modern homepage
-- Doctor profiles
-- Medical departments
-- Appointment section
-- Contact information
-
-## Technologies
-- WordPress
-- Elementor
-- CSS
-
-## 📸 Project Screenshots
-
-### Homepage
-![Hospital Homepage](screenshots/Hospital.jpg)
-
+← [Back to portfolio](../../README.md)
